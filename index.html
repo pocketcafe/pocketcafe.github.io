@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PocketCafe — Cloud Cyber Cafe & Digital Concierge</title>
-  <meta name="description" content="PocketCafe is your WhatsApp-first cloud cyber cafe for government exam forms, Aadhaar/PAN updates, Passport, Driving License, MSME, EPFO, and travel bookings with transparent ₹29–₹149 service fees." />
-  <meta name="theme-color" content="#0B1120" />
+  <title>PocketDesk — Cloud Cyber Cafe & Digital Concierge</title>
+  <meta name="description" content="PocketDesk is your WhatsApp-first cloud cyber cafe for government exam forms, Aadhaar/PAN updates, Passport, Driving License, MSME, EPFO, and travel bookings with transparent ₹29–₹149 service fees." />
+  <meta name="theme-color" content="#F8FAFC" />
 
   <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Sans Devanagari -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,27 +14,29 @@
 
   <style>
     :root {
-      --bg-primary: #070B14;
-      --bg-secondary: #0F172A;
-      --bg-card: rgba(15, 23, 42, 0.72);
-      --bg-card-hover: rgba(30, 41, 59, 0.85);
-      --border-subtle: rgba(148, 163, 184, 0.14);
-      --border-glow: rgba(249, 115, 22, 0.45);
-      --text-primary: #F8FAFC;
-      --text-secondary: #94A3B8;
+      --bg-primary: #F8FAFC;
+      --bg-secondary: #F1F5F9;
+      --bg-card: #FFFFFF;
+      --bg-card-hover: #FFFFFF;
+      --border-subtle: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
       --text-muted: #64748B;
-      --accent-orange: #F97316;
-      --accent-orange-hover: #EA580C;
-      --accent-blue: #3B82F6;
-      --accent-blue-soft: rgba(59, 130, 246, 0.14);
-      --accent-orange-soft: rgba(249, 115, 22, 0.14);
-      --accent-green: #22C55E;
-      --whatsapp: #25D366;
-      --whatsapp-dark: #16A34A;
-      --radius-lg: 18px;
-      --radius-md: 12px;
+      --accent-blue: #1D4ED8;
+      --accent-blue-hover: #1E40AF;
+      --accent-blue-soft: #EFF6FF;
+      --accent-blue-border: #BFDBFE;
+      --accent-green: #15803D;
+      --accent-green-hover: #166534;
+      --accent-green-soft: #F0FDF4;
+      --accent-green-border: #BBF7D0;
+      --radius-lg: 14px;
+      --radius-md: 10px;
       --radius-sm: 8px;
-      --shadow-lg: 0 20px 45px -15px rgba(0, 0, 0, 0.65);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -10px rgba(15, 23, 42, 0.10), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 16px 36px -14px rgba(15, 23, 42, 0.14), 0 4px 10px -4px rgba(15, 23, 42, 0.05);
     }
 
     * {
@@ -49,17 +51,14 @@
       color: var(--text-primary);
       line-height: 1.6;
       overflow-x: hidden;
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(59, 130, 246, 0.15) 0%, transparent 38%),
-        radial-gradient(circle at 88% 14%, rgba(249, 115, 22, 0.14) 0%, transparent 36%),
-        radial-gradient(circle at 50% 80%, rgba(59, 130, 246, 0.08) 0%, transparent 45%);
-      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, h3, h4 {
       font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
+      letter-spacing: -0.025em;
+      line-height: 1.22;
+      color: var(--text-primary);
     }
 
     a {
@@ -76,19 +75,19 @@
 
     .container {
       width: 100%;
-      max-width: 1180px;
+      max-width: 1160px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* Glass Navbar */
+    /* Clean Fintech Navbar */
     .navbar {
       position: sticky;
       top: 0;
       z-index: 100;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      background: rgba(7, 11, 20, 0.82);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -96,7 +95,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
+      height: 70px;
       gap: 14px;
     }
 
@@ -106,39 +105,40 @@
       gap: 10px;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 800;
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       letter-spacing: -0.03em;
+      color: var(--text-primary);
       flex-shrink: 0;
     }
 
     .brand-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--accent-orange), var(--accent-blue));
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--accent-blue);
       display: grid;
       place-items: center;
-      color: #fff;
+      color: #FFFFFF;
       font-weight: 800;
-      font-size: 1.05rem;
-      box-shadow: 0 6px 20px rgba(249, 115, 22, 0.35);
+      font-size: 0.98rem;
+      letter-spacing: -0.02em;
     }
 
     .brand span.accent {
-      color: var(--accent-orange);
+      color: var(--accent-blue);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
-      font-size: 0.92rem;
+      gap: 24px;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--text-secondary);
     }
 
     .nav-links a:hover {
-      color: var(--text-primary);
+      color: var(--accent-blue);
     }
 
     .nav-actions {
@@ -147,13 +147,13 @@
       gap: 10px;
     }
 
-    /* Clean Language Toggle Pill */
+    /* Language Toggle Pill */
     .lang-toggle {
       display: inline-flex;
       align-items: center;
       padding: 3px;
       border-radius: 999px;
-      background: rgba(15, 23, 42, 0.92);
+      background: var(--bg-secondary);
       border: 1px solid var(--border-subtle);
       gap: 2px;
       flex-shrink: 0;
@@ -165,7 +165,7 @@
       font-size: 0.78rem;
       font-weight: 700;
       color: var(--text-secondary);
-      transition: all 0.18s ease;
+      transition: all 0.16s ease;
       line-height: 1.2;
     }
 
@@ -174,9 +174,8 @@
     }
 
     .lang-btn.active {
-      background: linear-gradient(135deg, var(--accent-orange), #EA580C);
-      color: #fff;
-      box-shadow: 0 4px 12px -2px rgba(249, 115, 22, 0.55);
+      background: var(--accent-blue);
+      color: #FFFFFF;
     }
 
     .live-pill {
@@ -185,9 +184,9 @@
       gap: 7px;
       padding: 6px 12px;
       border-radius: 999px;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      color: #86EFAC;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
       font-size: 0.78rem;
       font-weight: 600;
     }
@@ -196,15 +195,14 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--accent-green);
-      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
-      animation: pulse 1.8s infinite;
+      background: #16A34A;
+      animation: pulse 2s infinite;
     }
 
     @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
-      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45); }
+      70% { box-shadow: 0 0 0 6px rgba(22, 163, 74, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
     }
 
     /* Buttons */
@@ -214,43 +212,44 @@
       justify-content: center;
       gap: 8px;
       padding: 11px 20px;
-      border-radius: 11px;
+      border-radius: 10px;
       font-weight: 600;
-      font-size: 0.92rem;
-      transition: all 0.2s ease;
+      font-size: 0.9rem;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.16s ease, box-shadow 0.18s ease;
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, var(--accent-orange), #EA580C);
-      color: #fff;
-      box-shadow: 0 8px 24px -6px rgba(249, 115, 22, 0.55);
+      background: var(--accent-blue);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
     }
 
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px -6px rgba(249, 115, 22, 0.7);
+      background: var(--accent-blue-hover);
+      transform: translateY(-1px);
     }
 
     .btn-whatsapp {
-      background: linear-gradient(135deg, #22C55E, #16A34A);
-      color: #fff;
-      box-shadow: 0 8px 24px -6px rgba(34, 197, 94, 0.5);
+      background: var(--accent-green);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
     }
 
     .btn-whatsapp:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px -6px rgba(34, 197, 94, 0.65);
+      background: var(--accent-green-hover);
+      transform: translateY(-1px);
     }
 
     .btn-outline {
-      background: rgba(15, 23, 42, 0.7);
-      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
     }
 
     .btn-outline:hover {
       border-color: var(--accent-blue);
-      background: rgba(59, 130, 246, 0.12);
+      color: var(--accent-blue);
+      background: var(--accent-blue-soft);
     }
 
     .mobile-menu-btn {
@@ -261,14 +260,15 @@
 
     /* Hero */
     .hero {
-      padding: 64px 0 56px;
-      position: relative;
+      padding: 58px 0 54px;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border-subtle);
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1.12fr 0.88fr;
-      gap: 40px;
+      gap: 44px;
       align-items: center;
     }
 
@@ -276,41 +276,48 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 6px 13px;
       border-radius: 999px;
       background: var(--accent-blue-soft);
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      color: #93C5FD;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 4.2vw, 3.35rem);
-      font-weight: 800;
+      border: 1px solid var(--accent-blue-border);
+      color: var(--accent-blue);
+      font-size: 0.8rem;
+      font-weight: 700;
       margin-bottom: 18px;
     }
 
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+      color: var(--text-primary);
+    }
+
+    /* Solid Royal Blue accent instead of AI gradient text */
     .gradient-text {
-      background: linear-gradient(95deg, #FB923C 0%, #F97316 42%, #60A5FA 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: var(--accent-blue);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-blue-border);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
     }
 
     .hero-sub {
       color: var(--text-secondary);
-      font-size: 1.05rem;
-      max-width: 580px;
-      margin-bottom: 28px;
+      font-size: 1.03rem;
+      max-width: 560px;
+      margin-bottom: 26px;
+    }
+
+    .hero-sub strong {
+      color: var(--text-primary);
     }
 
     .hero-ctas {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 30px;
+      gap: 12px;
+      margin-bottom: 26px;
     }
 
     .trust-strip {
@@ -318,45 +325,31 @@
       flex-wrap: wrap;
       gap: 16px;
       color: var(--text-secondary);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
+      font-weight: 500;
     }
 
     .trust-item {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
     }
 
     .trust-item svg {
-      color: var(--accent-orange);
+      color: var(--accent-green);
       flex-shrink: 0;
     }
 
-    /* Hero Interactive AI Live Desk Card */
+    /* Hero Interactive Live Desk Card (Clean Fintech Support Widget) */
     .hero-card {
-      background: linear-gradient(180deg, rgba(15, 23, 42, 0.94), rgba(15, 23, 42, 0.72));
-      border: 1px solid var(--border-subtle);
-      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
       padding: 20px;
       box-shadow: var(--shadow-lg);
-      position: relative;
-      overflow: hidden;
       display: flex;
       flex-direction: column;
       gap: 14px;
-    }
-
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 22px;
-      padding: 1px;
-      background: linear-gradient(135deg, rgba(249, 115, 22, 0.5), rgba(59, 130, 246, 0.35), transparent 68%);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
     }
 
     .console-header {
@@ -369,7 +362,8 @@
 
     .console-title {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
+      color: var(--text-primary);
       display: flex;
       align-items: center;
       gap: 8px;
@@ -380,18 +374,18 @@
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(34, 197, 94, 0.14);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      color: #86EFAC;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
 
     .desk-messages {
-      background: rgba(7, 11, 20, 0.78);
+      background: var(--bg-primary);
       border: 1px solid var(--border-subtle);
-      border-radius: 14px;
+      border-radius: 12px;
       padding: 14px;
       height: 255px;
       overflow-y: auto;
@@ -407,13 +401,13 @@
     }
 
     .desk-messages::-webkit-scrollbar-thumb {
-      background: rgba(148, 163, 184, 0.25);
+      background: #CBD5E1;
       border-radius: 999px;
     }
 
     .bubble {
       padding: 10px 13px;
-      border-radius: 13px;
+      border-radius: 12px;
       max-width: 90%;
       line-height: 1.5;
       white-space: pre-line;
@@ -422,30 +416,30 @@
 
     .bubble.user {
       align-self: flex-end;
-      background: rgba(59, 130, 246, 0.22);
-      border: 1px solid rgba(59, 130, 246, 0.38);
-      color: #E0F2FE;
+      background: var(--accent-blue);
+      color: #FFFFFF;
       border-bottom-right-radius: 4px;
     }
 
     .bubble.bot {
       align-self: flex-start;
-      background: rgba(30, 41, 59, 0.92);
+      background: #FFFFFF;
       border: 1px solid var(--border-subtle);
       color: var(--text-primary);
       border-bottom-left-radius: 4px;
+      box-shadow: var(--shadow-sm);
     }
 
     .bubble.bot strong {
-      color: #FDBA74;
+      color: var(--accent-blue);
     }
 
     .bubble small {
       display: block;
-      color: #86EFAC;
+      color: var(--accent-green);
       font-weight: 600;
       margin-top: 5px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
     }
 
     .typing-dots {
@@ -459,7 +453,7 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #94A3B8;
+      background: var(--text-muted);
       animation: bounce 1.2s infinite ease-in-out;
     }
 
@@ -482,16 +476,16 @@
       font-weight: 600;
       padding: 6px 11px;
       border-radius: 999px;
-      background: rgba(30, 41, 59, 0.8);
+      background: var(--bg-secondary);
       border: 1px solid var(--border-subtle);
-      color: #CBD5E1;
-      transition: all 0.18s ease;
+      color: var(--text-secondary);
+      transition: all 0.16s ease;
     }
 
     .chip-btn:hover {
-      border-color: var(--accent-orange);
-      color: #FDBA74;
-      background: rgba(249, 115, 22, 0.12);
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+      background: var(--accent-blue-soft);
     }
 
     .desk-form {
@@ -501,10 +495,10 @@
 
     .desk-input {
       flex: 1;
-      padding: 11px 14px;
-      border-radius: 11px;
-      background: rgba(7, 11, 20, 0.85);
-      border: 1px solid var(--border-subtle);
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
       font-family: inherit;
       font-size: 0.88rem;
@@ -513,73 +507,74 @@
 
     .desk-input:focus {
       border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
 
     .desk-send {
       padding: 0 16px;
-      border-radius: 11px;
-      background: linear-gradient(135deg, var(--accent-orange), #EA580C);
-      color: #fff;
+      border-radius: 10px;
+      background: var(--accent-blue);
+      color: #FFFFFF;
       font-weight: 700;
       font-size: 0.85rem;
-      transition: opacity 0.2s ease;
+      transition: background-color 0.16s ease;
     }
 
     .desk-send:hover {
-      opacity: 0.92;
+      background: var(--accent-blue-hover);
     }
 
     .desk-handoff {
       width: 100%;
       padding: 10px 14px;
-      border-radius: 11px;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.32);
-      color: #86EFAC;
+      border-radius: 10px;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
       font-size: 0.82rem;
-      font-weight: 600;
+      font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      transition: all 0.2s ease;
+      transition: all 0.18s ease;
     }
 
     .desk-handoff:hover {
-      background: var(--whatsapp-dark);
-      border-color: var(--whatsapp-dark);
-      color: #fff;
+      background: var(--accent-green);
+      border-color: var(--accent-green);
+      color: #FFFFFF;
     }
 
     /* Sections */
     section {
-      padding: 68px 0;
+      padding: 64px 0;
     }
 
     .section-head {
       text-align: center;
-      max-width: 680px;
-      margin: 0 auto 42px;
+      max-width: 660px;
+      margin: 0 auto 38px;
     }
 
     .section-tag {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.09em;
-      color: var(--accent-orange);
-      margin-bottom: 10px;
+      color: var(--accent-blue);
+      margin-bottom: 8px;
     }
 
     .section-head h2 {
-      font-size: clamp(1.75rem, 3vw, 2.45rem);
-      margin-bottom: 12px;
+      font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+      margin-bottom: 10px;
     }
 
     .section-head p {
       color: var(--text-secondary);
-      font-size: 0.98rem;
+      font-size: 0.96rem;
     }
 
     /* Filter & Search Bar */
@@ -587,7 +582,7 @@
       display: flex;
       flex-direction: column;
       gap: 16px;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
     .search-wrap {
@@ -608,49 +603,49 @@
 
     .search-input {
       width: 100%;
-      padding: 14px 16px 14px 46px;
-      border-radius: 14px;
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border-subtle);
+      padding: 13px 16px 13px 46px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.18s, box-shadow 0.18s;
     }
 
     .search-input:focus {
       border-color: var(--accent-blue);
-      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
 
     .filter-tabs {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     .filter-btn {
       padding: 8px 16px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--text-secondary);
-      background: rgba(15, 23, 42, 0.75);
+      background: #FFFFFF;
       border: 1px solid var(--border-subtle);
-      transition: all 0.2s ease;
+      transition: all 0.16s ease;
     }
 
     .filter-btn:hover {
       color: var(--text-primary);
-      border-color: rgba(148, 163, 184, 0.35);
+      border-color: var(--border-strong);
     }
 
     .filter-btn.active {
-      background: linear-gradient(135deg, var(--accent-orange), #EA580C);
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 6px 18px -4px rgba(249, 115, 22, 0.5);
+      background: var(--accent-blue);
+      color: #FFFFFF;
+      border-color: var(--accent-blue);
     }
 
     /* Services Grid */
@@ -668,13 +663,14 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .service-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--border-glow);
-      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+      border-color: var(--accent-blue-border);
+      box-shadow: var(--shadow-md);
     }
 
     .card-top {
@@ -686,30 +682,30 @@
     }
 
     .card-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
       display: grid;
       place-items: center;
       background: var(--accent-blue-soft);
-      color: #60A5FA;
-      font-size: 1.25rem;
+      border: 1px solid var(--accent-blue-border);
+      font-size: 1.2rem;
       flex-shrink: 0;
     }
 
     .card-cat {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(148, 163, 184, 0.12);
-      color: #CBD5E1;
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
     }
 
     .service-card h3 {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       margin-bottom: 8px;
       color: var(--text-primary);
     }
@@ -722,11 +718,11 @@
     }
 
     .price-box {
-      background: rgba(7, 11, 20, 0.65);
+      background: var(--bg-primary);
       border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 11px 14px;
-      margin-bottom: 16px;
+      border-radius: 10px;
+      padding: 10px 13px;
+      margin-bottom: 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -739,46 +735,46 @@
     }
 
     .price-label {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: var(--text-muted);
       text-transform: uppercase;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .price-amount {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.25rem;
+      font-size: 1.22rem;
       font-weight: 800;
-      color: #FB923C;
+      color: var(--text-primary);
     }
 
     .govt-fee-note {
       font-size: 0.74rem;
-      color: #93C5FD;
+      color: var(--accent-blue);
       text-align: right;
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .card-btn {
       width: 100%;
-      padding: 11px 16px;
-      border-radius: 11px;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.35);
-      color: #86EFAC;
-      font-weight: 600;
-      font-size: 0.88rem;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
+      font-weight: 700;
+      font-size: 0.86rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      transition: all 0.2s ease;
+      transition: all 0.18s ease;
     }
 
     .card-btn:hover {
-      background: var(--whatsapp-dark);
-      border-color: var(--whatsapp-dark);
-      color: #fff;
+      background: var(--accent-green);
+      border-color: var(--accent-green);
+      color: #FFFFFF;
     }
 
     .empty-state {
@@ -786,12 +782,18 @@
       text-align: center;
       padding: 44px 20px;
       background: var(--bg-card);
-      border: 1px dashed var(--border-subtle);
+      border: 1px dashed var(--border-strong);
       border-radius: var(--radius-lg);
       color: var(--text-secondary);
     }
 
     /* Horizontally Slidable Customer Feedback Carousel */
+    #feedback {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
     .reviews-shell {
       position: relative;
       display: flex;
@@ -827,7 +829,7 @@
       flex: 0 0 calc((100% - 40px) / 3);
       min-width: 290px;
       scroll-snap-align: start;
-      background: var(--bg-card);
+      background: var(--bg-primary);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 22px;
@@ -835,18 +837,15 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .review-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--border-glow);
-      box-shadow: 0 14px 32px -12px rgba(249, 115, 22, 0.25);
-    }
-
-    .review-card:nth-child(even):hover {
-      border-color: rgba(59, 130, 246, 0.55);
-      box-shadow: 0 14px 32px -12px rgba(59, 130, 246, 0.28);
+      transform: translateY(-2px);
+      border-color: var(--accent-blue-border);
+      background: #FFFFFF;
+      box-shadow: var(--shadow-md);
     }
 
     .review-head {
@@ -866,20 +865,20 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(59, 130, 246, 0.28), rgba(249, 115, 22, 0.28));
-      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: var(--accent-blue-soft);
+      border: 1px solid var(--accent-blue-border);
       display: grid;
       place-items: center;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 800;
-      font-size: 0.85rem;
-      color: #F8FAFC;
+      font-size: 0.84rem;
+      color: var(--accent-blue);
       flex-shrink: 0;
     }
 
     .review-name {
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--text-primary);
       display: flex;
       align-items: center;
@@ -887,7 +886,7 @@
     }
 
     .verified-tick {
-      color: #38BDF8;
+      color: var(--accent-blue);
       font-size: 0.85rem;
     }
 
@@ -902,16 +901,16 @@
       gap: 5px;
       padding: 4px 9px;
       border-radius: 999px;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      color: #86EFAC;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
       font-size: 0.7rem;
       font-weight: 700;
       white-space: nowrap;
     }
 
     .review-stars {
-      color: #FBBF24;
+      color: #D97706;
       font-size: 0.95rem;
       letter-spacing: 2px;
       margin-bottom: -4px;
@@ -919,8 +918,8 @@
 
     .review-text {
       font-size: 0.9rem;
-      color: #E2E8F0;
-      line-height: 1.55;
+      color: var(--text-secondary);
+      line-height: 1.58;
     }
 
     .review-service-pill {
@@ -929,27 +928,28 @@
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(148, 163, 184, 0.1);
-      color: #93C5FD;
+      background: var(--accent-blue-soft);
+      color: var(--accent-blue);
     }
 
     .slider-nav-btn {
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid var(--border-subtle);
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
       display: grid;
       place-items: center;
       flex-shrink: 0;
-      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.18s ease;
     }
 
     .slider-nav-btn:hover {
-      border-color: var(--accent-orange);
-      color: #FDBA74;
-      background: rgba(249, 115, 22, 0.14);
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+      background: var(--accent-blue-soft);
     }
 
     .slider-dots {
@@ -963,14 +963,14 @@
       width: 8px;
       height: 8px;
       border-radius: 999px;
-      background: rgba(148, 163, 184, 0.3);
-      transition: all 0.22s ease;
+      background: #CBD5E1;
+      transition: all 0.2s ease;
       padding: 0;
     }
 
     .slider-dot.active {
       width: 24px;
-      background: linear-gradient(90deg, var(--accent-orange), var(--accent-blue));
+      background: var(--accent-blue);
     }
 
     @media (max-width: 980px) {
@@ -992,36 +992,37 @@
     .split-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 20px;
+      border-radius: 16px;
       padding: 28px;
+      box-shadow: var(--shadow-sm);
     }
 
     .split-card.highlight {
-      border-color: rgba(249, 115, 22, 0.45);
-      background: linear-gradient(180deg, rgba(249, 115, 22, 0.08), rgba(15, 23, 42, 0.82));
+      border-color: var(--accent-blue-border);
+      background: #F8FBFF;
     }
 
     .split-badge {
       display: inline-block;
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       margin-bottom: 14px;
     }
 
     .split-badge.blue {
-      background: var(--accent-blue-soft);
-      color: #93C5FD;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
     }
 
     .split-badge.orange {
-      background: var(--accent-orange-soft);
-      color: #FDBA74;
+      background: var(--accent-blue-soft);
+      color: var(--accent-blue);
     }
 
     .split-card h3 {
-      font-size: 1.35rem;
+      font-size: 1.32rem;
       margin-bottom: 10px;
     }
 
@@ -1037,7 +1038,7 @@
       flex-direction: column;
       gap: 10px;
       font-size: 0.9rem;
-      color: #E2E8F0;
+      color: var(--text-primary);
     }
 
     .check-list li {
@@ -1050,8 +1051,8 @@
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: rgba(34, 197, 94, 0.16);
-      color: #4ADE80;
+      background: var(--accent-green-soft);
+      color: var(--accent-green);
       display: grid;
       place-items: center;
       font-size: 0.75rem;
@@ -1071,24 +1072,25 @@
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 26px;
-      position: relative;
+      box-shadow: var(--shadow-sm);
     }
 
     .step-num {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--accent-blue), #2563EB);
-      color: #fff;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent-blue);
+      color: #FFFFFF;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 800;
+      font-size: 0.9rem;
       display: grid;
       place-items: center;
       margin-bottom: 16px;
     }
 
     .step-card h3 {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       margin-bottom: 8px;
     }
 
@@ -1107,8 +1109,9 @@
     .trust-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 16px;
+      border-radius: 14px;
       padding: 22px;
+      box-shadow: var(--shadow-sm);
     }
 
     .trust-icon {
@@ -1122,20 +1125,21 @@
     }
 
     .trust-card p {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--text-secondary);
     }
 
     /* Custom Request Box */
     .custom-box {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.8));
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      border-radius: 22px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
       padding: 36px;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 32px;
       align-items: center;
+      box-shadow: var(--shadow-md);
     }
 
     .custom-form {
@@ -1144,12 +1148,25 @@
       gap: 12px;
     }
 
+    .custom-form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 680px) {
+      .custom-form-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+
     .form-input, .form-select {
       width: 100%;
-      padding: 13px 15px;
-      border-radius: 11px;
-      background: rgba(7, 11, 20, 0.8);
-      border: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
       font-family: inherit;
       font-size: 0.92rem;
@@ -1157,7 +1174,9 @@
     }
 
     .form-input:focus, .form-select:focus {
-      border-color: var(--accent-orange);
+      background: #FFFFFF;
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
 
     /* FAQ */
@@ -1172,8 +1191,9 @@
     .faq-item {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
+      box-shadow: var(--shadow-sm);
     }
 
     .faq-q {
@@ -1195,7 +1215,7 @@
       transition: max-height 0.25s ease;
       padding: 0 22px;
       color: var(--text-secondary);
-      font-size: 0.9rem;
+      font-size: 0.91rem;
     }
 
     .faq-item.open .faq-a {
@@ -1205,7 +1225,7 @@
 
     .faq-chevron {
       transition: transform 0.25s ease;
-      color: var(--accent-orange);
+      color: var(--accent-blue);
       font-weight: 700;
     }
 
@@ -1217,7 +1237,7 @@
     footer {
       border-top: 1px solid var(--border-subtle);
       padding: 48px 0 34px;
-      background: rgba(5, 8, 16, 0.9);
+      background: #FFFFFF;
       margin-top: 40px;
     }
 
@@ -1251,7 +1271,7 @@
     }
 
     .footer-col a:hover {
-      color: var(--accent-orange);
+      color: var(--accent-blue);
     }
 
     .footer-bottom {
@@ -1276,18 +1296,18 @@
       gap: 10px;
       padding: 13px 18px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #25D366, #16A34A);
-      color: #fff;
+      background: var(--accent-green);
+      color: #FFFFFF;
       font-weight: 700;
       font-size: 0.9rem;
-      box-shadow: 0 12px 30px rgba(22, 163, 74, 0.5);
-      transition: transform 0.2s ease;
+      box-shadow: 0 10px 24px -6px rgba(21, 128, 61, 0.45);
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
     .wa-fab:hover {
-      transform: translateY(-3px) scale(1.02);
+      background: var(--accent-green-hover);
+      transform: translateY(-2px);
     }
-
 
     /* Write a Review CTA & Dedicated Review Page */
     .feedback-cta-row {
@@ -1299,25 +1319,11 @@
     .review-form-card {
       max-width: 680px;
       margin: 0 auto;
-      background: linear-gradient(180deg, rgba(15, 23, 42, 0.94), rgba(15, 23, 42, 0.72));
-      border: 1px solid var(--border-subtle);
-      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
       padding: 32px;
-      box-shadow: var(--shadow-lg);
-      position: relative;
-    }
-
-    .review-form-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 22px;
-      padding: 1px;
-      background: linear-gradient(135deg, rgba(249, 115, 22, 0.45), rgba(59, 130, 246, 0.35), transparent 70%);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
+      box-shadow: var(--shadow-md);
     }
 
     .review-form-grid {
@@ -1339,17 +1345,17 @@
     .form-label {
       font-size: 0.84rem;
       font-weight: 600;
-      color: #CBD5E1;
+      color: var(--text-primary);
     }
 
     .form-textarea {
       width: 100%;
       min-height: 115px;
       resize: vertical;
-      padding: 13px 15px;
-      border-radius: 11px;
-      background: rgba(7, 11, 20, 0.8);
-      border: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
       font-family: inherit;
       font-size: 0.92rem;
@@ -1357,7 +1363,9 @@
     }
 
     .form-textarea:focus {
-      border-color: var(--accent-orange);
+      background: #FFFFFF;
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
 
     .star-picker {
@@ -1365,8 +1373,8 @@
       align-items: center;
       gap: 6px;
       padding: 8px 14px;
-      border-radius: 12px;
-      background: rgba(7, 11, 20, 0.78);
+      border-radius: 10px;
+      background: var(--bg-primary);
       border: 1px solid var(--border-subtle);
       width: fit-content;
     }
@@ -1374,33 +1382,33 @@
     .star-btn {
       font-size: 1.65rem;
       line-height: 1;
-      color: #334155;
+      color: #CBD5E1;
       transition: transform 0.15s ease, color 0.15s ease;
       padding: 2px;
     }
 
     .star-btn.active {
-      color: #FBBF24;
+      color: #D97706;
     }
 
     .star-btn:hover {
-      transform: scale(1.15);
+      transform: scale(1.12);
     }
 
     .star-rating-text {
       margin-left: 8px;
       font-size: 0.84rem;
-      font-weight: 600;
-      color: #FDBA74;
+      font-weight: 700;
+      color: var(--accent-blue);
     }
 
     .review-success-box {
       margin-top: 18px;
       padding: 16px 18px;
-      border-radius: 14px;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.35);
-      color: #DCFCE7;
+      border-radius: 12px;
+      background: var(--accent-green-soft);
+      border: 1px solid var(--accent-green-border);
+      color: var(--accent-green);
       display: none;
       flex-direction: column;
       gap: 10px;
@@ -1416,10 +1424,10 @@
       .review-form-card { padding: 22px; }
     }
 
-    /* Dedicated Subpage Views (Security & FAQ) */
+    /* Dedicated Subpage Views (Pricing, Security, FAQ & Review) */
     .nav-links a.active-link,
     .mobile-nav a.active-link {
-      color: var(--accent-orange);
+      color: var(--accent-blue);
       font-weight: 700;
     }
 
@@ -1430,11 +1438,11 @@
 
     .subpage-view {
       min-height: 70vh;
-      animation: fadeView 0.22s ease;
+      animation: fadeView 0.2s ease;
     }
 
     @keyframes fadeView {
-      from { opacity: 0; transform: translateY(8px); }
+      from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
@@ -1448,18 +1456,18 @@
       gap: 8px;
       padding: 9px 16px;
       border-radius: 10px;
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border-subtle);
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
       color: var(--text-primary);
       font-size: 0.88rem;
       font-weight: 600;
-      transition: all 0.2s ease;
+      transition: all 0.18s ease;
     }
 
     .back-home-btn:hover {
-      border-color: var(--accent-orange);
-      color: #FDBA74;
-      background: rgba(249, 115, 22, 0.12);
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+      background: var(--accent-blue-soft);
     }
 
     .subpage-view section {
@@ -1486,7 +1494,7 @@
       .services-grid { grid-template-columns: 1fr; }
       .trust-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; }
-      .hero { padding: 44px 0 36px; }
+      .hero { padding: 42px 0 36px; }
       .custom-box { padding: 24px; }
       .wa-fab span { display: none; }
       .wa-fab { padding: 15px; }
@@ -1498,7 +1506,7 @@
       flex-direction: column;
       gap: 12px;
       padding: 16px 20px 22px;
-      background: rgba(10, 15, 28, 0.98);
+      background: #FFFFFF;
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -1519,13 +1527,13 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#home" class="brand" data-view="home">
-        <span class="brand-icon">PC</span>
-        <span>Pocket<span class="accent">Cafe</span></span>
+        <span class="brand-icon">PD</span>
+        <span>Pocket<span class="accent">Desk</span></span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#services" data-view="home" data-section="services" data-i18n="nav_services">Services</a>
-        <a href="#pricing" data-view="home" data-section="pricing" data-i18n="nav_pricing">Pricing Promise</a>
+        <a href="#pricing" data-view="pricing" data-i18n="nav_pricing">Pricing Promise</a>
         <a href="#how-it-works" data-view="home" data-section="how-it-works" data-i18n="nav_how">How It Works</a>
         <a href="#security" data-view="security" data-i18n="nav_security">Security</a>
         <a href="#faq" data-view="faq" data-i18n="nav_faq">FAQ</a>
@@ -1539,7 +1547,7 @@
         </div>
 
         <span class="live-pill"><span class="live-dot"></span> <span data-i18n="desk_online">Desk Online</span></span>
-        <button class="btn btn-whatsapp nav-wa-btn" onclick="openWhatsApp('Hi PocketCafe! I need help with an online form or digital service.')" data-i18n="nav_wa">
+        <button class="btn btn-whatsapp nav-wa-btn" onclick="openWhatsApp('Hi PocketDesk! I need help with an online form or digital service.')" data-i18n="nav_wa">
           WhatsApp Desk
         </button>
         <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">
@@ -1552,7 +1560,7 @@
 
     <div class="mobile-nav" id="mobileNav">
       <a href="#services" data-view="home" data-section="services" onclick="toggleMobileNav()" data-i18n="nav_services">Services</a>
-      <a href="#pricing" data-view="home" data-section="pricing" onclick="toggleMobileNav()" data-i18n="nav_pricing">Pricing Promise</a>
+      <a href="#pricing" data-view="pricing" onclick="toggleMobileNav()" data-i18n="nav_pricing">Pricing Promise</a>
       <a href="#how-it-works" data-view="home" data-section="how-it-works" onclick="toggleMobileNav()" data-i18n="nav_how">How It Works</a>
       <a href="#security" data-view="security" onclick="toggleMobileNav()" data-i18n="nav_security">Security</a>
       <a href="#faq" data-view="faq" onclick="toggleMobileNav()" data-i18n="nav_faq">FAQ</a>
@@ -1576,7 +1584,7 @@
         </p>
 
         <div class="hero-ctas">
-          <button class="btn btn-whatsapp" onclick="openWhatsApp('Hi PocketCafe! I want to start a new service request.')">
+          <button class="btn btn-whatsapp" onclick="openWhatsApp('Hi PocketDesk! I want to start a new service request.')">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.019c0 1.766.461 3.49 1.337 5.008L2 22l5.107-1.339a9.978 9.978 0 004.924 1.298h.004c5.524 0 10.019-4.494 10.019-10.019C22.054 6.494 17.559 2 12.031 2zm5.829 14.236c-.246.693-1.434 1.326-1.99 1.41-.513.077-1.179.109-1.902-.12-.441-.141-1.007-.329-1.729-.641-3.043-1.314-5.031-4.38-5.183-4.582-.152-.202-1.236-1.646-1.236-3.139 0-1.494.782-2.228 1.06-2.532.277-.304.605-.38.807-.38.202 0 .403.002.58.011.186.009.435-.071.681.521.252.607.858 2.094.933 2.246.076.152.126.329.025.531-.101.202-.151.329-.303.506-.151.177-.318.396-.454.531-.151.151-.309.316-.133.619.177.304.784 1.294 1.683 2.095 1.156 1.031 2.132 1.351 2.435 1.503.303.152.48.126.656-.076.177-.202.757-.884.959-1.187.202-.304.404-.253.681-.152.278.101 1.766.833 2.069.985.303.152.505.227.58.354.076.126.076.733-.17 1.426z"/></svg>
             <span data-i18n="hero_cta_wa">Start on WhatsApp</span>
           </button>
@@ -1603,7 +1611,7 @@
       <div class="hero-card" id="liveDesk">
         <div class="console-header">
           <div class="console-title">
-            <span>🛰️</span> <span data-i18n="desk_title">PocketCafe Live Desk</span>
+            <span>🛰️</span> <span data-i18n="desk_title">PocketDesk Live Desk</span>
           </div>
           <span class="console-badge" id="deskStatusBadge">
             <span class="live-dot"></span> <span data-i18n="desk_badge">AI Active 24/7</span>
@@ -1612,7 +1620,7 @@
 
         <div class="desk-messages" id="deskMessages" aria-live="polite">
           <div class="bubble bot" id="deskWelcomeBubble" data-i18n-html="desk_welcome">
-            Namaste! I'm the <strong>PocketCafe Live Desk</strong> assistant. Ask me about exam form fees, document checklists, Live Photo verification, PAN/Aadhaar, Passport, or EPFO — in English or Hinglish.
+            Namaste! I'm the <strong>PocketDesk Live Desk</strong> assistant. Ask me about exam form fees, document checklists, Live Photo verification, PAN/Aadhaar, Passport, or EPFO — in English or Hinglish.
             <small>✓ Instant quotes • Zero hidden charges</small>
           </div>
         </div>
@@ -1710,41 +1718,6 @@
     </div>
   </section>
 
-  <!-- TRANSPARENT PRICING PROMISE -->
-  <section id="pricing">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-tag" data-i18n="price_tag">Zero Hidden Charges</span>
-        <h2 data-i18n="price_title">Transparent Two-Part Pricing</h2>
-        <p data-i18n="price_sub">Unlike traditional shops that bundle mystery margins, we always separate the official government fee from our digital assistance charge.</p>
-      </div>
-
-      <div class="pricing-split">
-        <div class="split-card">
-          <span class="split-badge blue" data-i18n="price_p1_badge">Part 1 • Official Portal Fee</span>
-          <h3 data-i18n="price_p1_title">Government / Exam Fee (At Actuals)</h3>
-          <p data-i18n="price_p1_desc">Paid strictly according to the official government portal or exam notification — zero markup from our side.</p>
-          <ul class="check-list">
-            <li><span class="dot">✓</span> <span data-i18n="price_p1_c1">Official payment challan &amp; receipt shared immediately</span></li>
-            <li><span class="dot">✓</span> <span data-i18n="price_p1_c2">Option to pay directly via UPI QR on the portal</span></li>
-            <li><span class="dot">✓</span> <span data-i18n="price_p1_c3">Exact rupee-for-rupee transparency</span></li>
-          </ul>
-        </div>
-
-        <div class="split-card highlight">
-          <span class="split-badge orange" data-i18n="price_p2_badge">Part 2 • PocketCafe Concierge Fee</span>
-          <h3 data-i18n="price_p2_title">Flat ₹29 to ₹149 Service Charge</h3>
-          <p data-i18n="price_p2_desc">Covers document scanning/resizing, accurate form filling, draft verification, and PDF delivery right to your WhatsApp.</p>
-          <ul class="check-list">
-            <li><span class="dot">✓</span> <span data-i18n="price_p2_c1">Photo, signature &amp; PDF compression included free</span></li>
-            <li><span class="dot">✓</span> <span data-i18n="price_p2_c2">Full screenshot preview for your approval before submit</span></li>
-            <li><span class="dot">✓</span> <span data-i18n="price_p2_c3">Pay service fee only after reviewing your draft</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- HOW IT WORKS -->
   <section id="how-it-works">
     <div class="container">
@@ -1794,13 +1767,58 @@
             <option value="Urgent (Within 1–2 Hours)" data-i18n="urg_urgent">Timeline: Urgent (Within 1–2 Hours)</option>
             <option value="Just checking fees & checklist" data-i18n="urg_check">Timeline: Just checking fees &amp; checklist</option>
           </select>
-          <button type="submit" class="btn btn-primary" data-i18n="custom_btn">Send Custom Request on WhatsApp →</button>
+          <div class="custom-form-actions">
+            <button type="submit" class="btn btn-whatsapp" data-i18n="custom_btn">Send Custom Request on WhatsApp</button>
+            <button type="button" id="customEmailBtn" class="btn btn-primary" data-i18n="custom_btn_email">Send Custom Request on Email</button>
+          </div>
         </form>
       </div>
     </div>
   </section>
 
   </main>
+
+  <!-- DEDICATED PRICING VIEW (Hidden on Home Page) -->
+  <div id="pricingView" class="subpage-view" hidden>
+    <div class="container subpage-topbar">
+      <button type="button" class="back-home-btn" data-view="home" data-i18n="back_home">← Back to Home</button>
+    </div>
+  <!-- TRANSPARENT PRICING PROMISE -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag" data-i18n="price_tag">Zero Hidden Charges</span>
+        <h2 data-i18n="price_title">Transparent Two-Part Pricing</h2>
+        <p data-i18n="price_sub">Unlike traditional shops that bundle mystery margins, we always separate the official government fee from our digital assistance charge.</p>
+      </div>
+
+      <div class="pricing-split">
+        <div class="split-card">
+          <span class="split-badge blue" data-i18n="price_p1_badge">Part 1 • Official Portal Fee</span>
+          <h3 data-i18n="price_p1_title">Government / Exam Fee (At Actuals)</h3>
+          <p data-i18n="price_p1_desc">Paid strictly according to the official government portal or exam notification — zero markup from our side.</p>
+          <ul class="check-list">
+            <li><span class="dot">✓</span> <span data-i18n="price_p1_c1">Official payment challan &amp; receipt shared immediately</span></li>
+            <li><span class="dot">✓</span> <span data-i18n="price_p1_c2">Option to pay directly via UPI QR on the portal</span></li>
+            <li><span class="dot">✓</span> <span data-i18n="price_p1_c3">Exact rupee-for-rupee transparency</span></li>
+          </ul>
+        </div>
+
+        <div class="split-card highlight">
+          <span class="split-badge orange" data-i18n="price_p2_badge">Part 2 • PocketDesk Concierge Fee</span>
+          <h3 data-i18n="price_p2_title">Flat ₹29 to ₹149 Service Charge</h3>
+          <p data-i18n="price_p2_desc">Covers document scanning/resizing, accurate form filling, draft verification, and PDF delivery right to your WhatsApp.</p>
+          <ul class="check-list">
+            <li><span class="dot">✓</span> <span data-i18n="price_p2_c1">Photo, signature &amp; PDF compression included free</span></li>
+            <li><span class="dot">✓</span> <span data-i18n="price_p2_c2">Full screenshot preview for your approval before submit</span></li>
+            <li><span class="dot">✓</span> <span data-i18n="price_p2_c3">Pay service fee only after reviewing your draft</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div>
 
   <!-- DEDICATED SECURITY VIEW (Hidden on Home Page) -->
   <div id="securityView" class="subpage-view" hidden>
@@ -1862,7 +1880,7 @@
               <span class="faq-chevron">+</span>
             </button>
             <div class="faq-a" data-i18n="faq1_a">
-              We first fill your form and send you a full preview screenshot to verify all details. You pay the government fee (at actuals) and PocketCafe service fee via UPI only when you are ready for final submission.
+              We first fill your form and send you a full preview screenshot to verify all details. You pay the government fee (at actuals) and PocketDesk service fee via UPI only when you are ready for final submission.
             </div>
           </div>
 
@@ -1919,8 +1937,8 @@
       <div class="container">
         <div class="section-head">
           <span class="section-tag" data-i18n="wrev_tag">Student &amp; User Feedback</span>
-          <h2 data-i18n="wrev_title">Share Your PocketCafe Experience</h2>
-          <p data-i18n="wrev_sub">Used PocketCafe for an exam form, Aadhaar/PAN, certificate, or ticket? Submit your review below — it will appear immediately in our Customer Feedback section.</p>
+          <h2 data-i18n="wrev_title">Share Your PocketDesk Experience</h2>
+          <p data-i18n="wrev_sub">Used PocketDesk for an exam form, Aadhaar/PAN, certificate, or ticket? Submit your review below — it will appear immediately in our Customer Feedback section.</p>
         </div>
 
         <div class="review-form-card">
@@ -1948,7 +1966,6 @@
                 <option value="EPFO / PF KYC">EPFO / PF Withdrawal &amp; KYC</option>
                 <option value="MSME / FSSAI Registration">MSME (Udyam) / FSSAI Registration</option>
                 <option value="Train / Flight / Bus Ticket">Train / Flight / Bus Tickets</option>
-                <option value="PDF / Resume Formatting">PDF Resize, Merge &amp; Resume</option>
                 <option value="Other Digital Service">Other Digital Service</option>
               </select>
             </div>
@@ -1995,8 +2012,8 @@
       <div class="footer-grid">
         <div>
           <a href="#home" class="brand" data-view="home">
-            <span class="brand-icon">PC</span>
-            <span>Pocket<span class="accent">Cafe</span></span>
+            <span class="brand-icon">PD</span>
+            <span>Pocket<span class="accent">Desk</span></span>
           </a>
           <p class="footer-desc" data-i18n="footer_desc">
             Cloud-first digital cyber cafe &amp; e-governance concierge. Fast, accurate, WhatsApp-driven online form assistance with transparent pricing.
@@ -2007,7 +2024,7 @@
           <h4 data-i18n="footer_links_title">Quick Links</h4>
           <ul>
             <li><a href="#services" data-view="home" data-section="services" data-i18n="footer_l1">All Services</a></li>
-            <li><a href="#pricing" data-view="home" data-section="pricing" data-i18n="nav_pricing">Pricing Promise</a></li>
+            <li><a href="#pricing" data-view="pricing" data-i18n="nav_pricing">Pricing Promise</a></li>
             <li><a href="#how-it-works" data-view="home" data-section="how-it-works" data-i18n="nav_how">How It Works</a></li>
             <li><a href="#security" data-view="security" data-i18n="footer_l4">Trust &amp; Security</a></li>
             <li><a href="#faq" data-view="faq" data-i18n="nav_faq">FAQ</a></li>
@@ -2020,20 +2037,21 @@
           <ul>
             <li data-i18n="footer_hours">Mon – Sun: 9:00 AM – 10:00 PM IST</li>
             <li data-i18n="footer_mode">Service Mode: 100% Online (WhatsApp)</li>
-            <li><a href="javascript:void(0)" onclick="openWhatsApp('Hi PocketCafe! I have a quick question.')" data-i18n="footer_chat">Chat with Support →</a></li>
+            <li><span data-i18n="footer_email_lbl">Email:</span> <a href="mailto:pocketdesk.help@gmail.com">pocketdesk.help@gmail.com</a></li>
+            <li><a href="javascript:void(0)" onclick="openWhatsApp('Hi PocketDesk! I have a quick question.')" data-i18n="footer_chat">Chat with Support →</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© <span id="year"></span> <span data-i18n="footer_copy">PocketCafe Digital Concierge. All rights reserved.</span></span>
-        <span data-i18n="footer_disclaimer">Disclaimer: PocketCafe is an independent private digital assistance service and is not affiliated with any government entity.</span>
+        <span>© <span id="year"></span> <span data-i18n="footer_copy">PocketDesk Digital Concierge. All rights reserved.</span></span>
+        <span data-i18n="footer_disclaimer">Disclaimer: PocketDesk is an independent private digital assistance service and is not affiliated with any government entity.</span>
       </div>
     </div>
   </footer>
 
   <!-- FLOATING WHATSAPP BUTTON -->
-  <a href="javascript:void(0)" class="wa-fab" onclick="openWhatsApp('Hi PocketCafe! I need assistance with an online service.')" aria-label="Chat on WhatsApp">
+  <a href="javascript:void(0)" class="wa-fab" onclick="openWhatsApp('Hi PocketDesk! I need assistance with an online service.')" aria-label="Chat on WhatsApp">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.019c0 1.766.461 3.49 1.337 5.008L2 22l5.107-1.339a9.978 9.978 0 004.924 1.298h.004c5.524 0 10.019-4.494 10.019-10.019C22.054 6.494 17.559 2 12.031 2zm5.829 14.236c-.246.693-1.434 1.326-1.99 1.41-.513.077-1.179.109-1.902-.12-.441-.141-1.007-.329-1.729-.641-3.043-1.314-5.031-4.38-5.183-4.582-.152-.202-1.236-1.646-1.236-3.139 0-1.494.782-2.228 1.06-2.532.277-.304.605-.38.807-.38.202 0 .403.002.58.011.186.009.435-.071.681.521.252.607.858 2.094.933 2.246.076.152.126.329.025.531-.101.202-.151.329-.303.506-.151.177-.318.396-.454.531-.151.151-.309.316-.133.619.177.304.784 1.294 1.683 2.095 1.156 1.031 2.132 1.351 2.435 1.503.303.152.48.126.656-.076.177-.202.757-.884.959-1.187.202-.304.404-.253.681-.152.278.101 1.766.833 2.069.985.303.152.505.227.58.354.076.126.076.733-.17 1.426z"/></svg>
     <span data-i18n="fab_text">Chat on WhatsApp</span>
   </a>
@@ -2044,7 +2062,7 @@
     // =========================================================================
     const CONFIG = {
       WHATSAPP_NUMBER: "917887259794",
-      BRAND_NAME: "PocketCafe",
+      BRAND_NAME: "PocketDesk",
       AI_WORKER_URL: "https://pocketcafe-ai.rahulyadav13400141.workers.dev",
       REVIEWS_API_URL: "https://pocketcafe-ai.rahulyadav13400141.workers.dev/reviews"
     };
@@ -2069,9 +2087,9 @@
         trust_strip_1: "Zero-Error Preview Before Submit",
         trust_strip_2: "Flat ₹29–₹149 Service Fee",
         trust_strip_3: "100% Private & Secure",
-        desk_title: "PocketCafe Live Desk",
+        desk_title: "PocketDesk Live Desk",
         desk_badge: "AI Active 24/7",
-        desk_welcome: 'Namaste! I\'m the <strong>PocketCafe Live Desk</strong> assistant. Ask me about exam form fees, document checklists, Live Photo verification, PAN/Aadhaar, Passport, or EPFO — in English or Hinglish.<small>✓ Instant quotes • Zero hidden charges</small>',
+        desk_welcome: 'Namaste! I\'m the <strong>PocketDesk Live Desk</strong> assistant. Ask me about exam form fees, document checklists, Live Photo verification, PAN/Aadhaar, Passport, or EPFO — in English or Hinglish.<small>✓ Instant quotes • Zero hidden charges</small>',
         chip_1: "Exam Form Fees",
         chip_2: "Live Photo Help",
         chip_3: "PAN / Aadhaar",
@@ -2100,8 +2118,8 @@
         nav_write_review: "Write a Review",
         rev_write_btn: "★ Write a Review",
         wrev_tag: "Student & User Feedback",
-        wrev_title: "Share Your PocketCafe Experience",
-        wrev_sub: "Used PocketCafe for an exam form, Aadhaar/PAN, certificate, or ticket? Submit your review below — it will appear immediately in our Customer Feedback section.",
+        wrev_title: "Share Your PocketDesk Experience",
+        wrev_sub: "Used PocketDesk for an exam form, Aadhaar/PAN, certificate, or ticket? Submit your review below — it will appear immediately in our Customer Feedback section.",
         wrev_name_lbl: "Your Name *",
         wrev_name_ph: "e.g., Ankit Verma",
         wrev_city_lbl: "City / State *",
@@ -2124,7 +2142,7 @@
         price_p1_c1: "Official payment challan & receipt shared immediately",
         price_p1_c2: "Option to pay directly via UPI QR on the portal",
         price_p1_c3: "Exact rupee-for-rupee transparency",
-        price_p2_badge: "Part 2 • PocketCafe Concierge Fee",
+        price_p2_badge: "Part 2 • PocketDesk Concierge Fee",
         price_p2_title: "Flat ₹29 to ₹149 Service Charge",
         price_p2_desc: "Covers document scanning/resizing, accurate form filling, draft verification, and PDF delivery right to your WhatsApp.",
         price_p2_c1: "Photo, signature & PDF compression included free",
@@ -2147,7 +2165,8 @@
         urg_normal: "Timeline: Normal (Today)",
         urg_urgent: "Timeline: Urgent (Within 1–2 Hours)",
         urg_check: "Timeline: Just checking fees & checklist",
-        custom_btn: "Send Custom Request on WhatsApp →",
+        custom_btn: "Send Custom Request on WhatsApp",
+        custom_btn_email: "Send Custom Request on Email",
         back_home: "← Back to Home",
         sec_tag: "Built for Trust",
         sec_title: "Your Documents Stay Private & Accurate",
@@ -2163,7 +2182,7 @@
         faq_tag: "Common Questions",
         faq_title: "Frequently Asked Questions",
         faq1_q: "When do I pay the service fee and government fee?",
-        faq1_a: "We first fill your form and send you a full preview screenshot to verify all details. You pay the government fee (at actuals) and PocketCafe service fee via UPI only when you are ready for final submission.",
+        faq1_a: "We first fill your form and send you a full preview screenshot to verify all details. You pay the government fee (at actuals) and PocketDesk service fee via UPI only when you are ready for final submission.",
         faq2_q: "Are my Aadhaar, PAN, and marksheet photos safe?",
         faq2_a: "Yes. Your documents are used strictly for the application you requested. Once you receive your final confirmation PDF, we can immediately purge your files on request.",
         faq3_q: "Do I need a scanner to send my documents?",
@@ -2179,9 +2198,10 @@
         footer_contact_title: "Desk Hours & Contact",
         footer_hours: "Mon – Sun: 9:00 AM – 10:00 PM IST",
         footer_mode: "Service Mode: 100% Online (WhatsApp)",
+        footer_email_lbl: "Email:",
         footer_chat: "Chat with Support →",
-        footer_copy: "PocketCafe Digital Concierge. All rights reserved.",
-        footer_disclaimer: "Disclaimer: PocketCafe is an independent private digital assistance service and is not affiliated with any government entity.",
+        footer_copy: "PocketDesk Digital Concierge. All rights reserved.",
+        footer_disclaimer: "Disclaimer: PocketDesk is an independent private digital assistance service and is not affiliated with any government entity.",
         fab_text: "Chat on WhatsApp"
       },
       hi: {
@@ -2200,9 +2220,9 @@
         trust_strip_1: "सबमिट से पहले ड्राफ्ट प्रीव्यू",
         trust_strip_2: "सिर्फ ₹29–₹149 सर्विस चार्ज",
         trust_strip_3: "100% प्राइवेट और सुरक्षित",
-        desk_title: "PocketCafe लाइव डेस्क",
+        desk_title: "PocketDesk लाइव डेस्क",
         desk_badge: "AI सक्रिय 24/7",
-        desk_welcome: 'नमस्ते! मैं <strong>PocketCafe लाइव डेस्क</strong> असिस्टेंट हूँ। एग्जाम फॉर्म फीस, डॉक्यूमेंट लिस्ट, लाइव फोटो वेरिफिकेशन, PAN/Aadhaar, Passport या EPFO के बारे में हिंदी या इंग्लिश में कुछ भी पूछें।<small>✓ तुरंत फीस कोट • कोई हिडन चार्ज नहीं</small>',
+        desk_welcome: 'नमस्ते! मैं <strong>PocketDesk लाइव डेस्क</strong> असिस्टेंट हूँ। एग्जाम फॉर्म फीस, डॉक्यूमेंट लिस्ट, लाइव फोटो वेरिफिकेशन, PAN/Aadhaar, Passport या EPFO के बारे में हिंदी या इंग्लिश में कुछ भी पूछें।<small>✓ तुरंत फीस कोट • कोई हिडन चार्ज नहीं</small>',
         chip_1: "एग्जाम फॉर्म फीस",
         chip_2: "लाइव फोटो मदद",
         chip_3: "PAN / Aadhaar",
@@ -2231,8 +2251,8 @@
         nav_write_review: "रिव्यू लिखें",
         rev_write_btn: "★ अपना रिव्यू लिखें",
         wrev_tag: "स्टूडेंट और यूज़र फीडबैक",
-        wrev_title: "PocketCafe के साथ अपना अनुभव साझा करें",
-        wrev_sub: "क्या आपने एग्जाम फॉर्म, आधार/पैन, सर्टिफिकेट या टिकट के लिए PocketCafe इस्तेमाल किया? नीचे रिव्यू लिखें — यह तुरंत होम पेज के फीडबैक सेक्शन में जुड़ जाएगा।",
+        wrev_title: "PocketDesk के साथ अपना अनुभव साझा करें",
+        wrev_sub: "क्या आपने एग्जाम फॉर्म, आधार/पैन, सर्टिफिकेट या टिकट के लिए PocketDesk इस्तेमाल किया? नीचे रिव्यू लिखें — यह तुरंत होम पेज के फीडबैक सेक्शन में जुड़ जाएगा।",
         wrev_name_lbl: "आपका नाम *",
         wrev_name_ph: "जैसे: अंकित वर्मा",
         wrev_city_lbl: "शहर / राज्य *",
@@ -2255,7 +2275,7 @@
         price_p1_c1: "ऑफिशियल पेमेंट चालान और रसीद तुरंत मिलती है",
         price_p1_c2: "पोर्टल के UPI QR पर सीधे पेमेंट का विकल्प",
         price_p1_c3: "एक-एक रुपये का पूरा हिसाब",
-        price_p2_badge: "भाग 2 • PocketCafe सर्विस चार्ज",
+        price_p2_badge: "भाग 2 • PocketDesk सर्विस चार्ज",
         price_p2_title: "फ्लैट ₹29 से ₹149 सर्विस चार्ज",
         price_p2_desc: "इसमें डॉक्यूमेंट स्कैनिंग/रिसाइजिंग, सही फॉर्म भरना, ड्राफ्ट वेरिफिकेशन और WhatsApp पर फाइनल PDF भेजना शामिल है।",
         price_p2_c1: "फोटो, सिग्नेचर और PDF साइज सेटिंग बिल्कुल फ्री",
@@ -2278,7 +2298,8 @@
         urg_normal: "समय: सामान्य (आज ही)",
         urg_urgent: "समय: अर्जेंट (1–2 घंटे के अंदर)",
         urg_check: "समय: सिर्फ फीस और डॉक्यूमेंट पूछना है",
-        custom_btn: "WhatsApp पर रिक्वेस्ट भेजें →",
+        custom_btn: "WhatsApp पर रिक्वेस्ट भेजें",
+        custom_btn_email: "ईमेल पर रिक्वेस्ट भेजें",
         back_home: "← होम पेज पर वापस जाएं",
         sec_tag: "भरोसे और सुरक्षा के लिए",
         sec_title: "आपके डॉक्यूमेंट्स 100% प्राइवेट और सुरक्षित",
@@ -2294,7 +2315,7 @@
         faq_tag: "अक्सर पूछे जाने वाले सवाल",
         faq_title: "आपके सवाल, हमारे जवाब (FAQ)",
         faq1_q: "सर्विस चार्ज और सरकारी फीस कब देनी होती है?",
-        faq1_a: "पहले हम आपका फॉर्म भरकर पूरा प्रीव्यू स्क्रीनशॉट भेजते हैं ताकि आप हर डिटेल चेक कर लें। जब आप फाइनल सबमिट के लिए तैयार हों, तभी UPI से सरकारी फीस (असल) और PocketCafe सर्विस चार्ज देना होता है।",
+        faq1_a: "पहले हम आपका फॉर्म भरकर पूरा प्रीव्यू स्क्रीनशॉट भेजते हैं ताकि आप हर डिटेल चेक कर लें। जब आप फाइनल सबमिट के लिए तैयार हों, तभी UPI से सरकारी फीस (असल) और PocketDesk सर्विस चार्ज देना होता है।",
         faq2_q: "क्या मेरे Aadhaar, PAN और मार्कशीट की फोटो सुरक्षित हैं?",
         faq2_a: "हाँ, बिल्कुल। आपके डॉक्यूमेंट्स सिर्फ उसी फॉर्म के लिए इस्तेमाल होते हैं जिसके लिए आपने कहा है। फाइनल PDF मिलने के बाद आपके कहने पर हम फाइल्स तुरंत डिलीट कर देते हैं।",
         faq3_q: "क्या डॉक्यूमेंट भेजने के लिए स्कैनर जरूरी है?",
@@ -2310,9 +2331,10 @@
         footer_contact_title: "समय और संपर्क",
         footer_hours: "सोम – रवि: सुबह 9:00 से रात 10:00 बजे तक",
         footer_mode: "सर्विस मोड: 100% ऑनलाइन (WhatsApp)",
+        footer_email_lbl: "ईमेल:",
         footer_chat: "सपोर्ट से चैट करें →",
-        footer_copy: "PocketCafe डिजिटल कॉन्सिएर्ज। सर्वाधिकार सुरक्षित।",
-        footer_disclaimer: "अस्वीकरण: PocketCafe एक स्वतंत्र निजी डिजिटल सहायता सेवा है और किसी भी सरकारी संस्था से संबद्ध नहीं है।",
+        footer_copy: "PocketDesk डिजिटल कॉन्सिएर्ज। सर्वाधिकार सुरक्षित।",
+        footer_disclaimer: "अस्वीकरण: PocketDesk एक स्वतंत्र निजी डिजिटल सहायता सेवा है और किसी भी सरकारी संस्था से संबद्ध नहीं है।",
         fab_text: "WhatsApp पर चैट करें"
       }
     };
@@ -2472,20 +2494,6 @@
         desc_hi: "कन्फर्म टिकट बुकिंग, तत्काल सहायता, आर्म्ड फोर्सेस फेयर फ्लाइट्स और वेब चेक-इन।",
         govtFee: "+ Ticket Fare (Actuals)",
         govtFee_hi: "+ टिकट किराया (असल)"
-      },
-      {
-        id: "doc-tools",
-        category: "certificates",
-        icon: "📎",
-        serviceFee: "₹29",
-        title: "PDF Resize, Merge & Resume Format",
-        title_hi: "PDF रिसाइज, मर्ज और रिज्यूमे फॉर्मेट",
-        categoryLabel: "Certificates",
-        categoryLabel_hi: "प्रमाण पत्र",
-        desc: "Custom KB compression for portals, multi-page PDF merge, image-to-PDF, and clean document edits.",
-        desc_hi: "पोर्टल के लिए सही KB साइज, मल्टी-पेज PDF मर्ज, फोटो-टू-PDF और साफ डॉक्यूमेंट एडिटिंग।",
-        govtFee: "No Govt. Fee",
-        govtFee_hi: "कोई सरकारी फीस नहीं"
       }
     ];
 
@@ -2694,7 +2702,7 @@
           const data = await res.json();
           removeTyping();
           const replyText = data.reply || getLocalSmartReply(clean).text;
-          const aiNote = currentLang === "hi" ? "✓ PocketCafe AI द्वारा उत्तर" : "✓ Powered by PocketCafe AI";
+          const aiNote = currentLang === "hi" ? "✓ PocketDesk AI द्वारा उत्तर" : "✓ Powered by PocketDesk AI";
           appendBubble("bot", replyText, aiNote);
           chatHistory.push({ role: "assistant", content: replyText });
           return;
@@ -2754,9 +2762,9 @@
       if (filtered.length === 0) {
         grid.innerHTML = `
           <div class="empty-state">
-            <h3 style="color:#F8FAFC; margin-bottom:8px;">${t("empty_title")}</h3>
+            <h3 style="color:var(--text-primary); margin-bottom:8px;">${t("empty_title")}</h3>
             <p style="margin-bottom:16px;">${t("empty_desc")}</p>
-            <button class="btn btn-whatsapp" onclick="openWhatsApp('Hi PocketCafe! I need help with: ${q.replace(/'/g, "")}')">
+            <button class="btn btn-whatsapp" onclick="openWhatsApp('Hi PocketDesk! I need help with: ${q.replace(/'/g, "")}')">
               ${t("empty_btn")}
             </button>
           </div>
@@ -2835,8 +2843,8 @@
         city_hi: "प्रयागराज, यूपी",
         service: "UPPSC & Domicile Cert.",
         service_hi: "UPPSC और निवास प्रमाण पत्र",
-        text: "Subah exam form ki last date thi aur cyber cafe band tha. PocketCafe ne 20 minute me photo resize karke form fill kar diya aur PDF bhej di.",
-        text_hi: "सुबह एग्जाम फॉर्म की लास्ट डेट थी और साइबर कैफे बंद था। PocketCafe ने 20 मिनट में फोटो रिसाइज करके फॉर्म भर दिया और PDF भेज दी।"
+        text: "Subah exam form ki last date thi aur cyber cafe band tha. PocketDesk ne 20 minute me photo resize karke form fill kar diya aur PDF bhej di.",
+        text_hi: "सुबह एग्जाम फॉर्म की लास्ट डेट थी और साइबर कैफे बंद था। PocketDesk ने 20 मिनट में फोटो रिसाइज करके फॉर्म भर दिया और PDF भेज दी।"
       },
       {
         initials: "MS",
@@ -2860,12 +2868,12 @@
       }
     ];
 
-    const LOCAL_REVIEWS_KEY = "pocketcafe_user_reviews_v1";
+    const LOCAL_REVIEWS_KEY = "pocketdesk_user_reviews_v1";
     let userReviews = [];
 
     function getInitials(name) {
       const parts = name.trim().split(/\s+/).filter(Boolean);
-      if (parts.length === 0) return "PC";
+      if (parts.length === 0) return "PD";
       if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
       return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
     }
@@ -2921,7 +2929,7 @@
         const rating = Math.min(5, Math.max(1, Number(r.rating) || 5));
         const stars = "★".repeat(rating) + "☆".repeat(5 - rating);
         const safeName = escapeHtml(r.name || "Student");
-        const safeInitials = escapeHtml(r.initials || getInitials(r.name || "PC"));
+        const safeInitials = escapeHtml(r.initials || getInitials(r.name || "PD"));
         const safeCity = escapeHtml(isHi ? (r.city_hi || r.city || "") : (r.city || ""));
         const safeText = escapeHtml(isHi ? (r.text_hi || r.text || "") : (r.text || ""));
         const safeService = escapeHtml(isHi ? (r.service_hi || r.service || "") : (r.service || ""));
@@ -3093,14 +3101,33 @@
       renderServices();
     });
 
-    // Custom Request Form
-    document.getElementById("customRequestForm").addEventListener("submit", (e) => {
+    // Custom Request Form (WhatsApp & Email)
+    const customRequestForm = document.getElementById("customRequestForm");
+    customRequestForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const name = document.getElementById("customName").value.trim();
       const service = document.getElementById("customService").value.trim();
       const urgency = document.getElementById("customUrgency").value;
       const msg = `Hi ${CONFIG.BRAND_NAME}! My name is ${name}. I need assistance with: *${service}*. (${urgency}). Please share the service fee and document list.`;
       openWhatsApp(msg);
+    });
+
+    document.getElementById("customEmailBtn").addEventListener("click", () => {
+      if (!customRequestForm.reportValidity()) return;
+      const name = document.getElementById("customName").value.trim();
+      const service = document.getElementById("customService").value.trim();
+      const urgency = document.getElementById("customUrgency").value;
+      const subject = encodeURIComponent(`Custom Service Request: ${service} — ${name}`);
+      const body = encodeURIComponent(
+        `Hi ${CONFIG.BRAND_NAME} Team,
+
+My name is ${name}.
+I need assistance with: ${service}
+Timeline: ${urgency}
+
+Please share the service fee and required document checklist.`
+      );
+      window.location.href = `mailto:pocketdesk.help@gmail.com?subject=${subject}&body=${body}`;
     });
 
     // FAQ Accordion
@@ -3122,6 +3149,7 @@
     // =========================================================================
     const views = {
       home: document.getElementById("homeView"),
+      pricing: document.getElementById("pricingView"),
       security: document.getElementById("securityView"),
       faq: document.getElementById("faqView"),
       review: document.getElementById("reviewView")
@@ -3134,7 +3162,7 @@
       });
 
       document.querySelectorAll("[data-view]").forEach((el) => {
-        const isPageLink = el.dataset.view === "security" || el.dataset.view === "faq" || el.dataset.view === "review";
+        const isPageLink = el.dataset.view === "pricing" || el.dataset.view === "security" || el.dataset.view === "faq" || el.dataset.view === "review";
         if (isPageLink) {
           el.classList.toggle("active-link", el.dataset.view === target);
         }
@@ -3166,7 +3194,9 @@
 
     function syncViewFromHash() {
       const hash = window.location.hash.replace("#", "").toLowerCase();
-      if (hash === "security" || hash === "trust") {
+      if (hash === "pricing") {
+        showView("pricing", null, false);
+      } else if (hash === "security" || hash === "trust") {
         showView("security", null, false);
       } else if (hash === "faq") {
         showView("faq", null, false);
