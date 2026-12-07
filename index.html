@@ -7,6 +7,18 @@
   <meta name="description" content="PocketDesk is your WhatsApp-first cloud cyber cafe for government exam forms, Aadhaar/PAN updates, Passport, Driving License, MSME, EPFO, and travel bookings with transparent ₹29–₹149 service fees." />
   <meta name="theme-color" content="#F8FAFC" />
 
+  <!-- Branded SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4ED8'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Arial, sans-serif' font-weight='800' font-size='28'%3EPD%3C/text%3E%3C/svg%3E" />
+
+  <!-- WhatsApp & Social Link Preview (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PocketDesk" />
+  <meta property="og:title" content="PocketDesk — Cloud Cyber Cafe & Digital Concierge" />
+  <meta property="og:description" content="Govt. Exam Forms, Aadhaar/PAN updates, Passport, Driving License, MSME, EPFO & Tickets done on WhatsApp with Zero-Error Preview & flat ₹29–₹149 fees." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="PocketDesk — Cloud Cyber Cafe & Digital Concierge" />
+  <meta name="twitter:description" content="Govt. Exam Forms, Aadhaar/PAN updates, Passport, Driving License, MSME, EPFO & Tickets done on WhatsApp with Zero-Error Preview & flat ₹29–₹149 fees." />
+
   <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Sans Devanagari -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1424,6 +1436,65 @@
       .review-form-card { padding: 22px; }
     }
 
+
+    /* Privacy & Refund Policy Cards */
+    .policy-grid {
+      max-width: 920px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .policy-card h3 {
+      font-size: 1.06rem;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .policy-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .policy-footer-bar {
+      max-width: 920px;
+      margin: 24px auto 0;
+      padding: 18px 22px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .policy-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 760px) {
+      .policy-grid { grid-template-columns: 1fr; }
+    }
+
     /* Dedicated Subpage Views (Pricing, Security, FAQ & Review) */
     .nav-links a.active-link,
     .mobile-nav a.active-link {
@@ -2006,6 +2077,64 @@
     </section>
   </div>
 
+  <!-- DEDICATED PRIVACY & REFUND POLICY VIEW (Hidden on Home Page) -->
+  <div id="privacyView" class="subpage-view" hidden>
+    <div class="container subpage-topbar">
+      <button type="button" class="back-home-btn" data-view="home" data-i18n="back_home">← Back to Home</button>
+    </div>
+    <section id="privacy">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="pol_tag">Clear Policies</span>
+          <h2 data-i18n="pol_title">Privacy &amp; Refund Policy</h2>
+          <p data-i18n="pol_sub">How we protect your personal documents, handle OTPs, and process service fee refunds.</p>
+        </div>
+
+        <div class="policy-grid">
+          <div class="policy-card">
+            <h3><span>📁</span> <span data-i18n="pol1_title">1. Document Confidentiality &amp; Deletion</span></h3>
+            <p data-i18n="pol1_desc">
+              Documents you share on WhatsApp or email (Aadhaar, PAN, marksheets, photos) are used strictly to complete your requested application. Once you receive your final confirmation PDF, you can request immediate deletion of your files at any time. We never sell or share your data with third parties.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3><span>🔑</span> <span data-i18n="pol2_title">2. Zero OTP &amp; Password Storage</span></h3>
+            <p data-i18n="pol2_desc">
+              PocketDesk never stores your portal passwords, banking credentials, or OTPs. When an official portal requires OTP verification, our operator coordinates with you live on WhatsApp so you share it only at the exact moment of submission.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3><span>💸</span> <span data-i18n="pol3_title">3. 100% Service Fee Refund Guarantee</span></h3>
+            <p data-i18n="pol3_desc">
+              We always share a full draft preview before final submission. If we are unable to submit your application due to an error on our side or portal closure prior to filing, you receive a 100% refund of the PocketDesk concierge fee within 24–48 hours.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3><span>🏛️</span> <span data-i18n="pol4_title">4. Official Government &amp; Portal Fees</span></h3>
+            <p data-i18n="pol4_desc">
+              Official exam, UIDAI, NSDL, RTO, or Passport fees paid directly to government portals are governed by the respective authority's rules once a payment challan or receipt is generated.
+            </p>
+          </div>
+        </div>
+
+        <div class="policy-footer-bar">
+          <span data-i18n="pol_help_text">Need file deletion or have a billing question? Reach our support desk directly:</span>
+          <div class="policy-footer-actions">
+            <button type="button" class="btn btn-whatsapp" onclick="openWhatsApp('Hi PocketDesk! I have a question regarding Privacy / Data Deletion / Refund.')">
+              <span data-i18n="pol_wa_btn">WhatsApp Support</span>
+            </button>
+            <a href="mailto:pocketdesk.help@gmail.com?subject=Privacy%20%2F%20Support%20Query" class="btn btn-outline" data-i18n="pol_email_btn">
+              Email Support
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
   <!-- FOOTER -->
   <footer>
     <div class="container">
@@ -2029,6 +2158,7 @@
             <li><a href="#security" data-view="security" data-i18n="footer_l4">Trust &amp; Security</a></li>
             <li><a href="#faq" data-view="faq" data-i18n="nav_faq">FAQ</a></li>
             <li><a href="#review" data-view="review" data-i18n="nav_write_review">Write a Review</a></li>
+            <li><a href="#privacy" data-view="privacy" data-i18n="nav_privacy">Privacy &amp; Refund Policy</a></li>
           </ul>
         </div>
 
@@ -2191,6 +2321,21 @@
         faq4_a: "Our operator coordinates with you live on WhatsApp so you share the OTP only at the exact moment it is needed, keeping the process fast and secure.",
         faq5_q: "How does Live Photo verification work for exams like SSC, IBPS, or RRB?",
         faq5_a: "For portals that require a live camera photo instead of an uploaded file, our operator fills out your entire form first and coordinates with you live on WhatsApp. At the photo step, we either share the official mobile capture link/QR code so you can click your live photo directly from your phone, or guide you through a quick 1-minute live session—ensuring proper lighting, plain background, and zero rejection.",
+        nav_privacy: "Privacy & Refund Policy",
+        pol_tag: "Clear Policies",
+        pol_title: "Privacy & Refund Policy",
+        pol_sub: "How we protect your personal documents, handle OTPs, and process service fee refunds.",
+        pol1_title: "1. Document Confidentiality & Deletion",
+        pol1_desc: "Documents you share on WhatsApp or email (Aadhaar, PAN, marksheets, photos) are used strictly to complete your requested application. Once you receive your final confirmation PDF, you can request immediate deletion of your files at any time. We never sell or share your data with third parties.",
+        pol2_title: "2. Zero OTP & Password Storage",
+        pol2_desc: "PocketDesk never stores your portal passwords, banking credentials, or OTPs. When an official portal requires OTP verification, our operator coordinates with you live on WhatsApp so you share it only at the exact moment of submission.",
+        pol3_title: "3. 100% Service Fee Refund Guarantee",
+        pol3_desc: "We always share a full draft preview before final submission. If we are unable to submit your application due to an error on our side or portal closure prior to filing, you receive a 100% refund of the PocketDesk concierge fee within 24–48 hours.",
+        pol4_title: "4. Official Government & Portal Fees",
+        pol4_desc: "Official exam, UIDAI, NSDL, RTO, or Passport fees paid directly to government portals are governed by the respective authority's rules once a payment challan or receipt is generated.",
+        pol_help_text: "Need file deletion or have a billing question? Reach our support desk directly:",
+        pol_wa_btn: "WhatsApp Support",
+        pol_email_btn: "Email Support",
         footer_desc: "Cloud-first digital cyber cafe & e-governance concierge. Fast, accurate, WhatsApp-driven online form assistance with transparent pricing.",
         footer_links_title: "Quick Links",
         footer_l1: "All Services",
@@ -2324,6 +2469,21 @@
         faq4_a: "हमारा ऑपरेटर WhatsApp पर आपके साथ लाइव संपर्क में रहता है, ताकि आप ठीक उसी समय OTP शेयर करें जब पोर्टल पर जरूरत हो। इससे काम तेज और सुरक्षित होता है।",
         faq5_q: "SSC, IBPS या RRB जैसे एग्जाम में Live Photo वेरिफिकेशन कैसे होता है?",
         faq5_a: "जिन पोर्टल पर अपलोड फोटो की जगह लाइव कैमरा फोटो जरूरी होती है, वहां हमारा ऑपरेटर पहले आपका पूरा फॉर्म भर देता है और WhatsApp पर आपसे लाइव जुड़ता है। फोटो स्टेप पर हम ऑफिशियल मोबाइल कैप्चर लिंक/QR शेयर करते हैं या 1 मिनट के लाइव सेशन से सही रोशनी और साफ बैकग्राउंड में आपकी फोटो कैप्चर करवाते हैं — ताकि फॉर्म बिल्कुल रिजेक्ट न हो।",
+        nav_privacy: "प्राइवेसी और रिफंड पॉलिसी",
+        pol_tag: "स्पष्ट नियम और नीतियां",
+        pol_title: "प्राइवेसी और रिफंड पॉलिसी",
+        pol_sub: "हम आपके व्यक्तिगत डॉक्यूमेंट्स की सुरक्षा, OTP प्रक्रिया और सर्विस चार्ज रिफंड को कैसे संभालते हैं।",
+        pol1_title: "1. डॉक्यूमेंट गोपनीयता और डिलीट सुविधा",
+        pol1_desc: "WhatsApp या ईमेल पर साझा किए गए आपके डॉक्यूमेंट्स (आधार, पैन, मार्कशीट, फोटो) केवल आपके द्वारा बताए गए फॉर्म को भरने के लिए उपयोग होते हैं। फाइनल PDF मिलने के बाद आप कभी भी अपनी फाइल्स तुरंत डिलीट करवा सकते हैं। हम आपका डेटा किसी तीसरे पक्ष को नहीं देते।",
+        pol2_title: "2. OTP और पासवर्ड कभी सेव नहीं होते",
+        pol2_desc: "PocketDesk कभी भी आपके पोर्टल पासवर्ड, बैंकिंग जानकारी या OTP सेव नहीं करता। जब भी किसी पोर्टल पर OTP की जरूरत होती है, हमारा ऑपरेटर WhatsApp पर लाइव जुड़ता है ताकि आप ठीक उसी समय OTP साझा करें।",
+        pol3_title: "3. 100% सर्विस चार्ज रिफंड गारंटी",
+        pol3_desc: "फाइनल सबमिट से पहले हम हमेशा पूरा ड्राफ्ट प्रीव्यू दिखाते हैं। यदि हमारी किसी गलती या सबमिशन से पहले पोर्टल बंद होने के कारण आपका फॉर्म सबमिट नहीं हो पाता, तो PocketDesk सर्विस चार्ज का 100% रिफंड 24–48 घंटे में वापस किया जाता है।",
+        pol4_title: "4. सरकारी और ऑफिशियल पोर्टल फीस",
+        pol4_desc: "सरकारी पोर्टल (एग्जाम, UIDAI, NSDL, RTO या पासपोर्ट) पर जमा की गई ऑफिशियल फीस का चालान/रसीद जनरेट होने के बाद उस पर संबंधित सरकारी पोर्टल के नियम लागू होते हैं।",
+        pol_help_text: "डॉक्यूमेंट डिलीट करवाना हो या रिफंड से जुड़ा कोई सवाल हो, सीधे संपर्क करें:",
+        pol_wa_btn: "WhatsApp सपोर्ट",
+        pol_email_btn: "ईमेल सपोर्ट",
         footer_desc: "क्लाउड-फर्स्ट डिजिटल साइबर कैफे और ई-गवर्नेंस सर्विस। WhatsApp पर तेज, सटीक और पारदर्शी ऑनलाइन फॉर्म सहायता।",
         footer_links_title: "क्विक लिंक्स",
         footer_l1: "सभी सेवाएं",
@@ -3152,7 +3312,8 @@ Please share the service fee and required document checklist.`
       pricing: document.getElementById("pricingView"),
       security: document.getElementById("securityView"),
       faq: document.getElementById("faqView"),
-      review: document.getElementById("reviewView")
+      review: document.getElementById("reviewView"),
+      privacy: document.getElementById("privacyView")
     };
 
     function showView(viewName, sectionId = null, updateHash = true) {
@@ -3162,7 +3323,7 @@ Please share the service fee and required document checklist.`
       });
 
       document.querySelectorAll("[data-view]").forEach((el) => {
-        const isPageLink = el.dataset.view === "pricing" || el.dataset.view === "security" || el.dataset.view === "faq" || el.dataset.view === "review";
+        const isPageLink = el.dataset.view === "pricing" || el.dataset.view === "security" || el.dataset.view === "faq" || el.dataset.view === "review" || el.dataset.view === "privacy";
         if (isPageLink) {
           el.classList.toggle("active-link", el.dataset.view === target);
         }
@@ -3202,6 +3363,8 @@ Please share the service fee and required document checklist.`
         showView("faq", null, false);
       } else if (hash === "review" || hash === "write-review") {
         showView("review", null, false);
+      } else if (hash === "privacy" || hash === "refund" || hash === "privacy-policy") {
+        showView("privacy", null, false);
       } else if (hash && hash !== "home" && document.getElementById(hash)) {
         showView("home", hash, false);
       } else {
